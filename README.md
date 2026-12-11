@@ -96,10 +96,13 @@ Database-Systems-Project/
 ├── style.css                # design and colour theme
 ├── schema.sql               # database + tables + 25 hotels (local MySQL / XAMPP)
 ├── schema_for_hosting.sql   # same, without CREATE DATABASE (for web hosting)
-├── Proposal.pdf                              # project proposal
+│
+├── Project Proposal.pdf                      # project proposal
+├── Project Report.pdf                        # project report 
 ├── Travel Agency Booking System.pptx         # presentation (PowerPoint)
 ├── Travel Agency Booking System.pdf          # presentation (PDF)
 ├── Travel Agency Booking System Script.pdf   # presentation script
+│
 └── README.md
 ```
 
